@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>hermes_control_base</name>
+  <version>1.0.0</version>
+  <description>Consolidated control stack for Hermes Robot</description>
+  <maintainer email="andrew@uci.edu">Andrew Trauger</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>hardware_interface</depend>
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>libgpiod</depend>
+  <depend>xacro</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <hardware_interface_plugin>hermes_control.xml</hardware_interface_plugin>
+  </export>
+</package>

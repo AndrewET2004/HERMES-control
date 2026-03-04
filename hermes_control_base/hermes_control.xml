@@ -1,0 +1,7 @@
+<library path="hermes_control">
+  <class name="hermes_control_base/HermesControl"
+         type="hermes_control_base::HermesControl"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>The Hermes Hardware Interface for TB6612FNG.</description>
+  </class>
+</library>
